@@ -1,4 +1,3 @@
-Welcome to the text wiki!
 Gits:
 www.gitlab.com
 www.github.com
